@@ -86,6 +86,7 @@ Load only when the specific framework/library is needed:
 - **[FIVEM-OX_INVENTORY.md](references/FIVEM-OX_INVENTORY.md)** — ox_inventory exports, items, metadata
 - **[FIVEM-OX_TARGET.md](references/FIVEM-OX_TARGET.md)** — ox_target zones, bones, options
 - **[FIVEM-OX_DOORLOCK.md](references/FIVEM-OX_DOORLOCK.md)** — ox_doorlock API
+- **[FIVEM-NSBRIDGE.md](references/FIVEM-NSBRIDGE.md)** — ns_bridge QBCore/ESX/QBox bridge: `NSBridge.*` client globals, server exports, SafeEvent anti-cheat, Discord logging
 - **[FIVEM-UI3D.md](references/FIVEM-UI3D.md)** — 3D UI patterns
 
 ## Quick Patterns
