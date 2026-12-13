@@ -21,6 +21,12 @@ One canonical layout — `SKILL.md` + `references/` — consumed by every agent 
 
 ---
 
+## Download (no git)
+
+[fivem-dev-skill-1.0.0.zip](https://github.com/RayesRP/fivem-dev/releases/download/v1.0.0/fivem-dev-skill-1.0.0.zip) — packaged `SKILL.md` + `references/` + bridges + installers. Unzip as `fivem-dev` under `~/.agents/skills`, `~/.claude/skills` or `~/.codex/skills`.
+
+Release page: [v1.0.0](https://github.com/RayesRP/fivem-dev/releases/tag/v1.0.0)
+
 ## Install
 
 ### One command (all runtimes)
