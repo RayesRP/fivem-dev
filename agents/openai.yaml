@@ -1,0 +1,4 @@
+interface:
+  display_name: "FiveM Dev"
+  short_description: "Expert FiveM resource developer"
+  default_prompt: "Use $fivem-dev to write or debug a FiveM resource"
